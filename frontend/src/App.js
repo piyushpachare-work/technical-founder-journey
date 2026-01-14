@@ -6,6 +6,8 @@ import Layout from './components/layout/Layout';
 import Dashboard from './pages/Dashboard';
 import PhaseDetail from './pages/PhaseDetail';
 import EngineeringMarvels from './pages/EngineeringMarvels';
+import SoloFounderCurriculum from './pages/SoloFounderCurriculum';
+import SoloFounderChapter from './pages/SoloFounderChapter';
 
 function App() {
     return (
@@ -17,6 +19,8 @@ function App() {
                         <Route path="/" element={<Dashboard />} />
                         <Route path="/phase/:phaseId" element={<PhaseDetail />} />
                         <Route path="/marvels" element={<EngineeringMarvels />} />
+                        <Route path="/curriculum" element={<SoloFounderCurriculum />} />
+                        <Route path="/curriculum/chapter/:chapterId" element={<SoloFounderChapter />} />
                     </Routes>
                 </Layout>
             </BrowserRouter>
@@ -25,3 +29,4 @@ function App() {
 }
 
 export default App;
+
